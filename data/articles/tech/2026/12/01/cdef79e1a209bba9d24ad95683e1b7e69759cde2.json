@@ -1,0 +1,32 @@
+{
+  "id": "cdef79e1a209bba9d24ad95683e1b7e69759cde2",
+  "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+  "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+  "canonicalUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-01T19:17:08.000Z",
+  "fetchedAt": "2026-12-02T07:31:55.815Z",
+  "category": "tech",
+  "tags": [
+    "AI",
+    "Biz & IT",
+    "Features",
+    "Security",
+    "Anthropic",
+    "lattices",
+    "post quantum cryptography"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/01/cdef79e1a209bba9d24ad95683e1b7e69759cde2.json",
+  "contentText": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant \" It’s the End of the World as We Know It .\" Now that the paper has been published, another song comes to mind: \" Is That All There Is ?\"\n\nThe unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today. Once it was finally released, the paper described nothing of the sort. Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors. MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA.\n\nImportant, but not for the reasons we were told\n\nTo appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512—the weakest form of ML-KEM—the algorithm produces intermediate mathematical problems with more than 2 10,400 , or roughly 10 3,131 , dimensions. Each dimension represents an independent coordinate in the mathematical space being analyzed.\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
