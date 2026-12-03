@@ -1,0 +1,31 @@
+{
+  "id": "0d00057aca4b7c58163583f8e3533d37874b5821",
+  "title": "How new materials can beat copper for internal chip wiring",
+  "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
+  "canonicalUrl": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-02T17:05:18.000Z",
+  "fetchedAt": "2026-12-03T09:47:08.343Z",
+  "category": "tech",
+  "tags": [
+    "Science",
+    "copper",
+    "materials science",
+    "Physics",
+    "Resistance",
+    "wiring"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/02/0d00057aca4b7c58163583f8e3533d37874b5821.json",
+  "contentText": "For decades, progress in computing has been a story about transistors getting smaller, but now the wires between those transistors are becoming a major bottleneck. “When we make transistors smaller and smaller, from planar transistors, to FinFET, to gate-all-around, the transistors are getting faster and faster,” said Haotian Su, an electrical engineer at Stanford University. “But interconnects are getting worse and worse because you need to make the wire smaller. And when you make the wire smaller, the resistance increases significantly.”\n\nThe point where the wires overtook the transistors came long ago. By the 180-nanometer node, Su said, the delay contributed by the copper wiring, not the speed of the transistors themselves, was already setting the pace of the circuit. To get around this wiring bottleneck, his team has made wires from a material that does the opposite of what copper does: The narrower it gets, the lower its resistivity goes.\n\nThe problem with copper\n\nCopper's problem comes down to the fact that its electrons travel a certain average distance before scattering—about 40 nanometers at room temperature. In a wire narrower than that, the electrons start colliding with the wire's own surfaces and grain boundaries instead of flowing freely. “Most studies show that when you shrink the thickness below about 20 nanometers, the resistivity starts increasing a lot,” Su said. “Roughly 10 to 20 nanometers is when copper becomes really bad.”\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
