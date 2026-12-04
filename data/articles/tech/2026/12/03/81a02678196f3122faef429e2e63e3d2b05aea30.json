@@ -1,0 +1,31 @@
+{
+  "id": "81a02678196f3122faef429e2e63e3d2b05aea30",
+  "title": "The NSA's six steps to prepare for post-quantum cryptography",
+  "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+  "canonicalUrl": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-03T22:46:16.000Z",
+  "fetchedAt": "2026-12-04T07:04:19.422Z",
+  "category": "tech",
+  "tags": [
+    "Security",
+    "Tech",
+    "cnsa",
+    "Executive Order 14412",
+    "National Security Agency",
+    "post quantum cryptography"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/03/81a02678196f3122faef429e2e63e3d2b05aea30.json",
+  "contentText": "The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately. Ars' Dan Goodin covered what's behind the announcement, what remains unclear, and whether there's cause for alarm. For administrators on the front lines who need to act, a helpful document is available.\n\nThe NSA released the advisory memo \" Immediate Actions to Push Toward Post-Quantum \" to provide guidance “to be shared broadly to reach all appropriate stakeholders.” The memo serves as a checklist of best practices to ensure what the NSA calls “quick wins with the broadest reach first” and aligns with planned transitions as outlined in Executive Order 14412 . The memo lists six ordered steps to prepare organizations for post-quantum cryptography (PQC), with an emphasis on National Security Systems.\n\nInventory\n\nThe guidance starts by identifying systems that currently use cryptographic algorithms that need updating. Organizations should then harden or replace any vulnerable systems. The guidance covers TLS (Transport Layer Security), IPsec, SSH, PKI (public key infrastructure), Wi-Fi, credentials, and code signing. By creating an inventory of vulnerable systems and dependencies, the NSA says items flagged as mission-critical can be prioritized over more isolated systems. Admins are advised to prioritize any system using algorithms not approved by CNSA 2.0 or CNSA 1.0 (Commercial National Security Algorithm Suite). The memo advises CNSA 1.0 as a baseline for systems that cannot support post-quantum algorithms. Anything that can’t be upgraded even to CNSA 1.0 goes into a mitigation plan, where the memo suggests a hardware refresh as the eventual fix.\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
