@@ -1,0 +1,29 @@
+{
+  "id": "3fbbab71c440488e3fd2d807bbf4b953533000d0",
+  "title": "Chrome will stop trusting popular HTTPS certificates in March",
+  "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+  "canonicalUrl": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-04T20:09:20.000Z",
+  "fetchedAt": "2026-12-05T00:36:16.134Z",
+  "category": "tech",
+  "tags": [
+    "Google",
+    "Security",
+    "google",
+    "security"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/04/3fbbab71c440488e3fd2d807bbf4b953533000d0.json",
+  "contentText": "Google is preparing to shake up online security. The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027. Any site still using HTTPS certificate chains that include P-256 CA after the cutoff will produce a full-page warning in Chrome to inform users of the risks. The actual risks are still murky, though.\n\nGoogle advises certification authorities using the P-256 standard to immediately begin work on issuing new keys. The company recommends moving to one that is compliant with the Commercial National Security Algorithm Suite (CNSA) 1.0 system. This will be a significant undertaking—it is estimated that 27.5 percent of new TLS certificates issued in November 2026 were directly signed by issuing CAs using P-256 keys. Google notes that it has contacted all issuers that rely on P-256 to ensure they are aware of the changes.\n\nSeparately, Google is strongly urging website operators to move their own server keys away from ECDSA P-256. The company also suggests using a hybrid ML-KEM key agreement setup, which will protect the site's traffic from future attacks. As for the future of certificate chains, Google is still moving toward Merkle Tree Certificates (MTCs). It announced support for this more secure \"tree head\" model of trust in February .\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
