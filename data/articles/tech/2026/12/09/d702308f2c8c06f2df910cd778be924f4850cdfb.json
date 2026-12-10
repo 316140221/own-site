@@ -1,0 +1,31 @@
+{
+  "id": "d702308f2c8c06f2df910cd778be924f4850cdfb",
+  "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+  "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+  "canonicalUrl": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-09T19:24:38.000Z",
+  "fetchedAt": "2026-12-10T06:04:57.383Z",
+  "category": "tech",
+  "tags": [
+    "Biz & IT",
+    "Backblaze",
+    "backup",
+    "cloud",
+    "cloud storage",
+    "privacy"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/09/d702308f2c8c06f2df910cd778be924f4850cdfb.json",
+  "contentText": "Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn.\n\nLast month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedIn” on the enterprise storage service. Security researcher Simon Fondrie-Teitler shared purported screenshots showing the behavior when accessing B2’s file browsing page. He explained:\n\nIt sends data to https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g when you click on the name of a file. But what is it sending? At first it looks like random or garbage data. But if you run the data through a base64 decode and then a gzip decompression, it reveals a JSON blob with a decent bit of metadata. At the bottom, in the ‘attributes’ section, is 'ata-file-details-name' with the clicked filename (it includes path data if the file isn't at the top level). It also includes 'data-file-details-id' with details about when the file was uploaded.\n\nThe post made its way to Reddit this month, and this week, Backblaze CEO Gleb Budman said that the third-party tool “has been removed from the signed-in portions of our website, thus resolving that issue.”\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
