@@ -1,0 +1,27 @@
+{
+  "id": "91060fda5ba58d0970eb2f4dbdfde8e30ba7114a",
+  "title": "Falling Object with Air Resistance",
+  "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to t…",
+  "canonicalUrl": "https://nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance",
+  "source": {
+    "id": "nasa_release",
+    "name": "NASA - News Releases",
+    "url": "https://www.nasa.gov/",
+    "feedUrl": "https://www.nasa.gov/news-release/feed/",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-11T17:04:24.000Z",
+  "fetchedAt": "2026-12-11T17:35:21.151Z",
+  "category": "science",
+  "tags": [
+    "Beginners Guide to Aeronautics",
+    "Aeronautics STEM"
+  ],
+  "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600",
+  "language": "en",
+  "storagePath": "data/articles/science/2026/12/11/91060fda5ba58d0970eb2f4dbdfde8e30ba7114a.json",
+  "contentText": "3 min read\n\nPreparations for Next Moonwalk Simulations Underway (and Underwater)\n\nBEGINNER’S GUIDE TO AERONAUTICS\n\nFalling Object with Air Resistance\n\nForce\n\nAn object that is falling through the&nbsp;atmosphere&nbsp;is subjected to two external&nbsp;forces.&nbsp;The first force is the gravitational force, expressed as the&nbsp;weight&nbsp;of the object, and the second force is the aerodynamic&nbsp;drag&nbsp;of the object. The&nbsp;weight equation&nbsp;defines the weight&nbsp; W &nbsp;to be equal to the mass&nbsp; m &nbsp;of the object times the gravitational acceleration&nbsp; g :\n\n\\[\\LARGE W=m\\cdot g\\ \\]\n\nGravitational Acceleration\n\nThe value of&nbsp; g &nbsp;is 9.8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only&nbsp;force&nbsp;acting on the object. But in the atmosphere, the motion of a falling object is opposed by the aerodynamic&nbsp;drag. The&nbsp;drag equation&nbsp;tells us that drag&nbsp; D &nbsp;is equal to a&nbsp;drag coefficient&nbsp; Cd &nbsp;times one half the air&nbsp;density&nbsp; rho (ρ) &nbsp;times the&nbsp;velocity&nbsp; V &nbsp;squared times a reference&nbsp;area&nbsp; A &nbsp;on which the drag coefficient is based:\n\nOn the figure at the top, and in the equation below, the density is expressed by the Greek symbol “rho”. The symbol looks like a script “p”. This is the standard symbol used by aeronautical engineers.&nbsp;\n\n\\[\\LARGE D=Cd\\cdot \\frac{\\rho\\cdot V^2\\cdot A}2\\ \\]\n\nNewton’s Second Law of Motion\n\nThe motion of any moving object can be described by Newton’s&nbsp;second law&nbsp;of motion, force&nbsp; F &nbsp;equals mass&nbsp; m &nbsp;times acceleration&nbsp; a :\n\n\\[\\LARGE F=m\\cdot a\\ \\]\n\nWe can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:\n\n\\[\\LARGE a=\\frac Fm\\ \\]\n\nWeight and drag are&nbsp; forces &nbsp;which are&nbsp;vector quantities. The&nbsp; net external force &nbsp;is then equal to the&nbsp;difference&nbsp;of the weight and the drag forces:\n\n\\[\\LARGE F=W-D\\ \\]\n\nThe acceleration of the object then becomes:\n\n\\[\\LARGE a=\\frac{W-D}m\\ \\]\n\nDrag Force\n\nThe&nbsp; drag force &nbsp;depends on the square of the velocity. So as the body accelerates its velocity and the drag increase. It quickly reaches a point where the drag is exactly equal to the weight. When drag is equal to weight, there is&nbsp; no net external force &nbsp;on the object, and the acceleration becomes zero. The object then falls at a constant velocity as described by Newton’s&nbsp;first law&nbsp;of motion. The constant velocity is called the&nbsp;terminal velocity.\n\nGuide to Aerodynamics\n\nReturn to Top\n\nFacebook logo\n\n@NASA @NASAaero @NASAes\n\n@NASA @NASAaero @NASA_es\n\nInstagram logo\n\nLinkedin logo\n\n@NASA\n\nExplore More\n\n2 min read\n\nBasic Object Motion\n\nArticle\n\n16 minutes ago\n\nMotion of Free Falling Object\n\n17 minutes ago\n\nFree Fall without Air Resistance\n\nKeep Exploring\n\nDiscover More Topics From NASA\n\nAeronautics STEM\n\nAeronautics\n\nNASA STEM Opportunities and Activities For Students\n\nLearning Resources\n\nShare\n\n-\n\n-\n\n-\n\n-\n\nDetails\n\nLast Updated\n\nDec 11, 2026\n\nEditor\n\nLillian Gipson\n\nContact\n\nBGA Support\n\n&#103;&#114;c&#45;&#100;&#108;-&#98;&#103;a-su&#112;p&#111;r&#116;&#64;m&#97;il.&#110;a&#115;a.gov\n\nRelated Terms\n\n- Beginners Guide to Aeronautics",
+  "contentSource": "content:encoded"
+}
