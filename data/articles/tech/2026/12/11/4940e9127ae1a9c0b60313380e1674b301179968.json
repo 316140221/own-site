@@ -1,0 +1,30 @@
+{
+  "id": "4940e9127ae1a9c0b60313380e1674b301179968",
+  "title": "Discord is ditching Electron for a new Rust-based client",
+  "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+  "canonicalUrl": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-11T22:24:07.000Z",
+  "fetchedAt": "2026-12-12T09:09:12.731Z",
+  "category": "tech",
+  "tags": [
+    "Tech",
+    "AccessKit",
+    "Discord Phoenix",
+    "GPUI",
+    "rust"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/11/4940e9127ae1a9c0b60313380e1674b301179968.json",
+  "contentText": "Back to the bleeding edge\n\nThe idea of Discord heading to Rust isn't new. A 2020 blog post discussed the engineering advantages of Rust over Go for the Read States service and how Go's garbage collector was periodically scanning the entire cache every few minutes, causing latency and CPU spikes. At the time, Discord was already implementing Rust for Go Live video capture, its own game SDK, backend services, and more. The blog goes on to share an ethos of cutting-edge development that looks like it is still applicable today. \"Discord has never been afraid of embracing new technologies that look promising... If a piece of technology is promising and gives us an advantage, we do not mind dealing with the inherent difficulties and instability of the bleeding edge. This is one of the ways we’ve quickly reached 250+ million users with less than 50 engineers.\" The migration eventually increased Discord's cache capacity.\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
