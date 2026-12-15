@@ -1,0 +1,30 @@
+{
+  "id": "dfc9151094697d403ae918e0eb142ff897327fd6",
+  "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+  "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+  "canonicalUrl": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-14T19:47:27.000Z",
+  "fetchedAt": "2026-12-15T04:25:34.657Z",
+  "category": "tech",
+  "tags": [
+    "Tech",
+    "Microsoft Azure",
+    "Microsoft Cloud",
+    "Microsoft365",
+    "RDAgent"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/14/dfc9151094697d403ae918e0eb142ff897327fd6.json",
+  "contentText": "Microsoft has provided its own account of an Azure outage that ran for more than 11 hours and contributed to hundreds of flight cancellations in India. Full details of the event are still developing, as Microsoft has not released a Post-Incident Review (PIR) yet. The company was quick to assure the public that the initial investigation revealed \"no evidence that this incident was caused by a cybersecurity event.\"\n\nAccording to Microsoft's report, the outage lasted from December 13 at 17:20 UTC until 04:30 UTC on December 14. \"Affected customers experienced failed storage operations, increased latency, and intermittent availability,\" the company said, adding that \"other Azure services that depend on the impacted storage infrastructure, including virtual machines and database services, also experienced disruption.\" A subset of Azure Storage clusters failed, and those failures cascaded and took down systems that depended on them.\n\nThe Azure outage can be traced to its Host Agent, specifically RDAgent, the software that manages the Azure Storage servers. Microsoft identified indications of memory corruption within the agent that may have contributed to it unexpectedly terminating or refusing to start. In an effort to prevent the failures from spreading, Microsoft suspended activity across its standard deployment systems at 19:20 UTC, and the rate of new server failures stabilized. Microsoft's engineers say that the underlying causes of the memory corruption are still under investigation.\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
