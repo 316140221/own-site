@@ -1,0 +1,31 @@
+{
+  "id": "0d7711ded4b49aca00fcdfba81ea0aa55a589005",
+  "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+  "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+  "canonicalUrl": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-18T17:23:52.000Z",
+  "fetchedAt": "2026-12-18T21:33:47.378Z",
+  "category": "tech",
+  "tags": [
+    "Biz & IT",
+    "Security",
+    "eCommerce",
+    "fraud",
+    "payment cards",
+    "skimmers"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/18/0d7711ded4b49aca00fcdfba81ea0aa55a589005.json",
+  "contentText": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September.\n\nSites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways.\n\nAI is changing the economics of skimmer attacks\n\nRegardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended.\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
