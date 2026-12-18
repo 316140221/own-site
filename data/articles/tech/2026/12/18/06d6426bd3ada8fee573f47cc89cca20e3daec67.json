@@ -1,0 +1,30 @@
+{
+  "id": "06d6426bd3ada8fee573f47cc89cca20e3daec67",
+  "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+  "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+  "canonicalUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-18T16:33:45.000Z",
+  "fetchedAt": "2026-12-18T17:21:56.198Z",
+  "category": "tech",
+  "tags": [
+    "AI",
+    "Google",
+    "Artificial Intelligence",
+    "gemini",
+    "google"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/18/06d6426bd3ada8fee573f47cc89cca20e3daec67.json",
+  "contentText": "It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts. Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company's AI ecosystem. Google claims Helium should improve on Hydrogen's capabilities modestly while using fewer tokens, and pricing will remain the same.\n\nAccording to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen. Coding tasks complete up to twice as fast when compared to Hydrogen as well. Google also claims the new model's outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens. That means you'll save on your usage quota (or API spend) compared to the last lightweight Gemini model.\n\nLighter models tend to get tripped up when a task involves multiple steps and tool calls, but Google says Helium has been optimized specifically for this use case. In the Zapier AutomationBench v1.5 test, Helium reaches 52 percent versus Hydrogen's 44 percent. In the HLE-Diamond multi-domain reasoning test, Helium manages 64.7 percent at xhigh, six points above Hydrogen. Google claims this puts it ahead of all other models in its weight class.\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
