@@ -1,25 +1,25 @@
 {
-  "startedAt": "2026-12-18T21:33:47.168Z",
-  "finishedAt": "2026-12-18T21:33:50.344Z",
+  "startedAt": "2026-12-19T01:00:42.409Z",
+  "finishedAt": "2026-12-19T01:00:43.807Z",
   "fetch": {
     "sources": 31,
     "ok": 29,
-    "failed": 1,
-    "paused": 1,
-    "added": 182,
-    "backfilled": 1,
-    "duplicates": 422,
+    "failed": 0,
+    "paused": 2,
+    "added": 150,
+    "backfilled": 2,
+    "duplicates": 454,
     "skipped": 0,
     "retries": 0
   },
   "cleanup": {
-    "removedCount": 94,
+    "removedCount": 310,
     "archived": true,
-    "archivePath": "archives/articles-2019-07-15-to-2026-08-08.tgz",
-    "cutoffDate": "2026-09-19"
+    "archivePath": "archives/articles-2026-09-19-to-2026-09-19.tgz",
+    "cutoffDate": "2026-09-20"
   },
   "indexes": {
-    "totalArticles": 30609,
+    "totalArticles": 30449,
     "duplicateIds": 0,
     "duplicateUrls": 0,
     "deletedDuplicates": 0,
@@ -39,12 +39,12 @@
         "lastPublishedAt": "2026-12-16T11:50:03.000Z"
       },
       {
-        "id": "hollywood_reporter",
-        "lastPublishedAt": "2026-12-18T20:47:08.000Z"
+        "id": "billboard",
+        "lastPublishedAt": "2026-12-19T00:45:27.000Z"
       },
       {
-        "id": "billboard",
-        "lastPublishedAt": "2026-12-18T21:32:02.000Z"
+        "id": "hollywood_reporter",
+        "lastPublishedAt": "2026-12-19T00:22:17.000Z"
       },
       {
         "id": "sciencedaily_health",
@@ -64,75 +64,75 @@
       },
       {
         "id": "nasa_release",
-        "lastPublishedAt": "2026-12-18T20:21:49.000Z"
+        "lastPublishedAt": "2026-12-18T23:22:21.000Z"
       },
       {
         "id": "space_com",
-        "lastPublishedAt": "2026-12-18T21:02:34.000Z"
+        "lastPublishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
         "id": "cbs_sports",
         "lastPublishedAt": "2026-12-18T00:05:00.000Z"
       },
       {
+        "id": "wired",
+        "lastPublishedAt": "2026-12-18T23:41:56.000Z"
+      },
+      {
         "id": "theverge",
-        "lastPublishedAt": "2026-12-18T19:01:12.000Z"
+        "lastPublishedAt": "2026-12-18T23:47:42.000Z"
       },
       {
         "id": "techmeme",
-        "lastPublishedAt": "2026-12-18T21:00:53.000Z"
+        "lastPublishedAt": "2026-12-19T00:15:00.000Z"
+      },
+      {
+        "id": "arstechnica",
+        "lastPublishedAt": "2026-12-18T23:23:02.000Z"
       },
       {
         "id": "sciencedaily_computers",
         "lastPublishedAt": "2026-12-18T12:53:19.000Z"
       },
       {
-        "id": "arstechnica",
-        "lastPublishedAt": "2026-12-18T21:06:44.000Z"
-      },
-      {
-        "id": "wired",
-        "lastPublishedAt": "2026-12-18T16:00:00.000Z"
-      },
-      {
-        "id": "france24_all",
-        "lastPublishedAt": "2026-12-18T20:50:07.000Z"
-      },
-      {
-        "id": "france24_es",
-        "lastPublishedAt": "2026-12-18T20:38:36.000Z"
-      },
-      {
-        "id": "npr_news",
-        "lastPublishedAt": "2026-12-18T15:53:15.000Z"
-      },
-      {
-        "id": "france24_fr",
-        "lastPublishedAt": "2026-12-18T21:23:30.000Z"
+        "id": "cbs_world",
+        "lastPublishedAt": "2026-12-18T16:35:53.000Z"
       },
       {
         "id": "cbs_us",
-        "lastPublishedAt": "2026-12-18T20:48:00.000Z"
+        "lastPublishedAt": "2026-12-18T23:53:28.000Z"
       },
       {
-        "id": "un_news_all",
-        "lastPublishedAt": "2026-12-18T12:00:00.000Z"
+        "id": "france24_all",
+        "lastPublishedAt": "2026-12-18T23:00:36.000Z"
+      },
+      {
+        "id": "france24_es",
+        "lastPublishedAt": "2026-12-19T00:45:54.000Z"
+      },
+      {
+        "id": "france24_fr",
+        "lastPublishedAt": "2026-12-18T22:51:14.000Z"
       },
       {
         "id": "cbs_politics",
         "lastPublishedAt": "2026-12-18T20:23:00.000Z"
       },
       {
-        "id": "cbs_world",
-        "lastPublishedAt": "2026-12-18T16:35:53.000Z"
+        "id": "npr_news",
+        "lastPublishedAt": "2026-12-18T23:47:40.000Z"
       },
       {
-        "id": "propublica_main",
-        "lastPublishedAt": "2026-12-18T20:50:00.000Z"
+        "id": "un_news_all",
+        "lastPublishedAt": "2026-12-18T12:00:00.000Z"
       },
       {
         "id": "un_news_zh",
         "lastPublishedAt": "2026-12-18T12:00:00.000Z"
+      },
+      {
+        "id": "propublica_main",
+        "lastPublishedAt": "2026-12-18T20:50:00.000Z"
       }
     ]
   },
@@ -142,7 +142,7 @@
     "reason": "no-items",
     "enabled": true,
     "mode": "empty",
-    "updatedAt": "2026-12-18T21:33:54.261Z",
+    "updatedAt": "2026-12-19T01:00:46.957Z",
     "itemCount": 0,
     "errorCount": 0
   },
@@ -153,7 +153,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.169Z",
+      "fetchedAt": "2026-12-19T01:00:42.410Z",
       "parsedItems": 30,
       "added": 0,
       "backfilled": 0,
@@ -166,11 +166,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.169Z",
+      "fetchedAt": "2026-12-19T01:00:42.410Z",
       "parsedItems": 10,
-      "added": 0,
+      "added": 1,
       "backfilled": 0,
-      "duplicates": 10,
+      "duplicates": 9,
       "skipped": 0
     },
     "cbs_moneywatch": {
@@ -179,11 +179,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.169Z",
+      "fetchedAt": "2026-12-19T01:00:42.410Z",
       "parsedItems": 30,
-      "added": 4,
+      "added": 0,
       "backfilled": 0,
-      "duplicates": 26,
+      "duplicates": 30,
       "skipped": 0
     },
     "sciencedaily_business": {
@@ -192,7 +192,7 @@
       "status": 304,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.169Z",
+      "fetchedAt": "2026-12-19T01:00:42.410Z",
       "parsedItems": 0,
       "added": 0,
       "backfilled": 0,
@@ -205,11 +205,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.378Z",
+      "fetchedAt": "2026-12-19T01:00:42.565Z",
       "parsedItems": 20,
-      "added": 7,
+      "added": 3,
       "backfilled": 0,
-      "duplicates": 13,
+      "duplicates": 17,
       "skipped": 0
     },
     "theverge": {
@@ -218,11 +218,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.381Z",
+      "fetchedAt": "2026-12-19T01:00:42.567Z",
       "parsedItems": 10,
-      "added": 1,
+      "added": 3,
       "backfilled": 0,
-      "duplicates": 9,
+      "duplicates": 7,
       "skipped": 0
     },
     "wired": {
@@ -231,11 +231,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.412Z",
+      "fetchedAt": "2026-12-19T01:00:42.682Z",
       "parsedItems": 50,
-      "added": 0,
+      "added": 2,
       "backfilled": 0,
-      "duplicates": 50,
+      "duplicates": 48,
       "skipped": 0
     },
     "techmeme": {
@@ -244,11 +244,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.447Z",
+      "fetchedAt": "2026-12-19T01:00:42.697Z",
       "parsedItems": 15,
-      "added": 12,
+      "added": 9,
       "backfilled": 0,
-      "duplicates": 3,
+      "duplicates": 6,
       "skipped": 0
     },
     "sciencedaily_computers": {
@@ -257,7 +257,7 @@
       "status": 304,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.453Z",
+      "fetchedAt": "2026-12-19T01:00:42.700Z",
       "parsedItems": 0,
       "added": 0,
       "backfilled": 0,
@@ -270,11 +270,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.460Z",
+      "fetchedAt": "2026-12-19T01:00:42.714Z",
       "parsedItems": 50,
-      "added": 6,
+      "added": 1,
       "backfilled": 0,
-      "duplicates": 44,
+      "duplicates": 49,
       "skipped": 0
     },
     "nasa_release": {
@@ -283,11 +283,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.509Z",
+      "fetchedAt": "2026-12-19T01:00:42.842Z",
       "parsedItems": 10,
-      "added": 4,
+      "added": 1,
       "backfilled": 0,
-      "duplicates": 6,
+      "duplicates": 9,
       "skipped": 0
     },
     "sciencedaily_science": {
@@ -296,7 +296,7 @@
       "status": 304,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.588Z",
+      "fetchedAt": "2026-12-19T01:00:42.886Z",
       "parsedItems": 0,
       "added": 0,
       "backfilled": 0,
@@ -309,7 +309,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.620Z",
+      "fetchedAt": "2026-12-19T01:00:42.941Z",
       "parsedItems": 80,
       "added": 79,
       "backfilled": 0,
@@ -322,7 +322,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.628Z",
+      "fetchedAt": "2026-12-19T01:00:42.948Z",
       "parsedItems": 30,
       "added": 8,
       "backfilled": 0,
@@ -335,7 +335,7 @@
       "status": 304,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.647Z",
+      "fetchedAt": "2026-12-19T01:00:42.949Z",
       "parsedItems": 0,
       "added": 0,
       "backfilled": 0,
@@ -344,11 +344,11 @@
     },
     "espn_news": {
       "ok": false,
-      "paused": false,
-      "status": 202,
-      "error": "Not an RSS/Atom feed (content-type: text/html; charset=UTF-8). ",
+      "paused": true,
+      "status": null,
+      "error": "Paused until 2026-12-25T21:33:47.732Z",
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.732Z",
+      "fetchedAt": "2026-12-19T01:00:42.998Z",
       "parsedItems": 0,
       "added": 0,
       "backfilled": 0,
@@ -361,7 +361,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.752Z",
+      "fetchedAt": "2026-12-19T01:00:42.998Z",
       "parsedItems": 30,
       "added": 0,
       "backfilled": 0,
@@ -374,7 +374,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.763Z",
+      "fetchedAt": "2026-12-19T01:00:43.014Z",
       "parsedItems": 0,
       "added": 0,
       "backfilled": 0,
@@ -387,7 +387,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.771Z",
+      "fetchedAt": "2026-12-19T01:00:43.020Z",
       "parsedItems": 10,
       "added": 10,
       "backfilled": 0,
@@ -400,7 +400,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.871Z",
+      "fetchedAt": "2026-12-19T01:00:43.068Z",
       "parsedItems": 10,
       "added": 10,
       "backfilled": 0,
@@ -413,7 +413,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:47.907Z",
+      "fetchedAt": "2026-12-19T01:00:43.219Z",
       "parsedItems": 24,
       "added": 3,
       "backfilled": 0,
@@ -426,11 +426,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.048Z",
+      "fetchedAt": "2026-12-19T01:00:43.275Z",
       "parsedItems": 24,
-      "added": 11,
+      "added": 5,
       "backfilled": 0,
-      "duplicates": 13,
+      "duplicates": 19,
       "skipped": 0
     },
     "france24_es": {
@@ -439,11 +439,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.062Z",
+      "fetchedAt": "2026-12-19T01:00:43.294Z",
       "parsedItems": 24,
-      "added": 8,
-      "backfilled": 1,
-      "duplicates": 16,
+      "added": 6,
+      "backfilled": 2,
+      "duplicates": 18,
       "skipped": 0
     },
     "un_news_all": {
@@ -452,11 +452,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.087Z",
+      "fetchedAt": "2026-12-19T01:00:43.328Z",
       "parsedItems": 30,
-      "added": 3,
+      "added": 0,
       "backfilled": 0,
-      "duplicates": 27,
+      "duplicates": 30,
       "skipped": 0
     },
     "un_news_zh": {
@@ -465,7 +465,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.130Z",
+      "fetchedAt": "2026-12-19T01:00:43.334Z",
       "parsedItems": 30,
       "added": 0,
       "backfilled": 0,
@@ -478,11 +478,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.133Z",
+      "fetchedAt": "2026-12-19T01:00:43.355Z",
       "parsedItems": 30,
-      "added": 6,
+      "added": 2,
       "backfilled": 0,
-      "duplicates": 24,
+      "duplicates": 28,
       "skipped": 0
     },
     "cbs_politics": {
@@ -491,11 +491,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.152Z",
+      "fetchedAt": "2026-12-19T01:00:43.378Z",
       "parsedItems": 30,
-      "added": 2,
+      "added": 0,
       "backfilled": 0,
-      "duplicates": 28,
+      "duplicates": 30,
       "skipped": 0
     },
     "fed_press": {
@@ -504,7 +504,7 @@
       "status": 304,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.153Z",
+      "fetchedAt": "2026-12-19T01:00:43.399Z",
       "parsedItems": 0,
       "added": 0,
       "backfilled": 0,
@@ -517,7 +517,7 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.161Z",
+      "fetchedAt": "2026-12-19T01:00:43.444Z",
       "parsedItems": 7,
       "added": 7,
       "backfilled": 0,
@@ -530,11 +530,11 @@
       "status": 200,
       "error": null,
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.175Z",
+      "fetchedAt": "2026-12-19T01:00:43.577Z",
       "parsedItems": 20,
-      "added": 1,
+      "added": 0,
       "backfilled": 0,
-      "duplicates": 19,
+      "duplicates": 20,
       "skipped": 0
     },
     "politifact_all": {
@@ -543,7 +543,7 @@
       "status": null,
       "error": "Paused until 2026-12-23T22:02:00.219Z",
       "retries": 0,
-      "fetchedAt": "2026-12-18T21:33:48.188Z",
+      "fetchedAt": "2026-12-19T01:00:43.578Z",
       "parsedItems": 0,
       "added": 0,
       "backfilled": 0,
