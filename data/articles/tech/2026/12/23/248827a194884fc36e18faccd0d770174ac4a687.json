@@ -1,0 +1,29 @@
+{
+  "id": "248827a194884fc36e18faccd0d770174ac4a687",
+  "title": "Hundreds of papers include randomly generated data",
+  "summary": "Only a subset of cases present the random data as genuine, though.",
+  "canonicalUrl": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
+  "source": {
+    "id": "arstechnica",
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-23T17:50:51.000Z",
+  "fetchedAt": "2026-12-23T22:32:26.271Z",
+  "category": "tech",
+  "tags": [
+    "Science",
+    "Computer science",
+    "random numbers",
+    "research fraud"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/23/248827a194884fc36e18faccd0d770174ac4a687.json",
+  "contentText": "The polymath and computer pioneer John von Neumann once wrote, “Anyone who considers arithmetical methods of producing random digits is, of course, in the state of sin.” That’s because random numbers produced by a computer aren’t really random. They’re generated through a procedure based on a seed, and a list of random numbers generated from the same seed will always be the same. That doesn’t usually matter; numbers generated from a long, obscure seed are pretty hard to guess. But if your seed is, say, \"42,\" the sin becomes more obvious.\n\nRecently, two science sleuths have been scouring the web to uncover scientific articles guilty of this particular sin as part of a broader “metascience” project aiming to better audit the scientific literature. They’ve found hundreds of papers that claim to present data from real experiments done in the real world, but where the data appears to actually have been randomly generated with a simple seed, like \"42,\" \"0,\" or \"123.\"\n\nA few of the findings are causing a stir. They’ve driven a Nobel-winning scientist to spend a weekend re-analyzing data and cast additional shade on an economist who was already facing pressure for deceptive work. Others are due to simple mix-ups that authors were happy to fix and don’t change the papers’ conclusions.\n\nRead full article\n\nComments",
+  "contentSource": "content:encoded"
+}
