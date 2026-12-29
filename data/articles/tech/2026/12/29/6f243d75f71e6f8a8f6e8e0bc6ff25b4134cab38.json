@@ -1,0 +1,24 @@
+{
+  "id": "6f243d75f71e6f8a8f6e8e0bc6ff25b4134cab38",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about…",
+  "canonicalUrl": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source": {
+    "id": "theverge",
+    "name": "The Verge",
+    "url": "https://www.theverge.com/",
+    "feedUrl": "https://www.theverge.com/rss/index.xml",
+    "country": "US",
+    "language": "en",
+    "weight": null
+  },
+  "publishedAt": "2026-12-29T11:11:29.000Z",
+  "fetchedAt": "2026-12-29T17:41:52.843Z",
+  "category": "tech",
+  "tags": [],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "language": "en",
+  "storagePath": "data/articles/tech/2026/12/29/6f243d75f71e6f8a8f6e8e0bc6ff25b4134cab38.json",
+  "contentText": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity.\n\nIn an updated Claude Support article , Anthropic said the module was a \"fraud prevention test\" that ran b …\n\nRead the full story at The Verge.",
+  "contentSource": "content"
+}
